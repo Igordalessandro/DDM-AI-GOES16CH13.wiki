@@ -51,4 +51,5 @@ DDM_X64_4GB_RAM_Windows.bat -> for 4gb ram.
 DDM_X64_6GB_RAM_Windows.bat -> for 6gb ram.  
 DDM_X64_8GB_RAM_Windows.bat -> for 8gb ram.  
 
-if you reached the program main screen after this step, everything should be working fine.
+if you reached the program main screen after this step, everything should be working fine.  
+Feel free to check the [wiki](https://github.com/Igordalessandro/DDM-AI-GOES16CH13/wiki); or go to the [next manual page](https://github.com/Igordalessandro/DDM-AI-GOES16CH13/wiki/Main-interface.#interface-overview).

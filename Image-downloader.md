@@ -15,5 +15,5 @@ if you don't know how to do that follow the [generate links steps](https://githu
 If everything is ok the interface should start to download and crop the images.  
 ![image](https://user-images.githubusercontent.com/43395153/213809387-555bdf73-fd8b-4097-b36b-fd2dc510c4aa.png)
 
-The console will display the image number vs the total images listed.
+The console will display the image date and number vs the total images listed.
   

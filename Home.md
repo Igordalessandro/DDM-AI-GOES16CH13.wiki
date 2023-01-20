@@ -7,4 +7,4 @@ Here you can find all the needed information for operating the GOES 16 DDM.
 1 - [Dependences](https://github.com/Igordalessandro/DDM-AI-GOES16CH13/wiki/Installation-for-windows.).  
 2 - [Installation](https://github.com/Igordalessandro/DDM-AI-GOES16CH13/wiki/Installation-for-windows.).  
 
-# **Code customization for your own uses**
+# **Code customization for your own use**

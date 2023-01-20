@@ -10,5 +10,5 @@ Developer disclaimer: I'm doing full stack research software for **->free<-**, I
 
 There are 8 main buttons from top to botton: Load config (button 1), generate download links(button 2), download images(button 3), IA set-up(button 4), folder mapper(button 5), image spliter(button 6), image comparator(button 7) and quit (button 8). here is the workflow:  
 
-![usage](https://user-images.githubusercontent.com/43395153/213798232-01c5822e-323f-491e-8e9c-6905587a7855.jpg)
+![usage](https://user-images.githubusercontent.com/43395153/213801472-44dd09e4-c6ee-4c04-adca-f5dce39523a2.jpg)
 

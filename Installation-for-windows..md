@@ -13,7 +13,7 @@ HD: up to 10GB.
 Dependencies:  
 DDM Requires at least java jdk-19.0.1.(included in the download rar!)  
 
-# **How to check and install the requirements**  
+# **How to check and install the Dependencies**  
 
 (if you don't have java, skip to the java install instructions)  
 If you already have java but you want to know if its at least the jdk-19.0.1. you can check your java home by pressing Windows key and R key at the same time to open the Run box. If you are unable to open the run box via the shortcuts you can search 'run' on windows taskbar.

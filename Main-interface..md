@@ -1,0 +1,11 @@
+# **Interface overview**
+
+![image](https://user-images.githubusercontent.com/43395153/213788090-4f535344-07cb-415e-9bcf-ac5395b6bfc3.png)  
+
+***
+
+Developer disclaimer: I'm doing full stack research software for **->free<-**, I'm not even personally involved in any specific research myself. The consequence of that is that whoever uses my software gets to see my credits in front of it. I know it's malpractice to do such things, but it's free!. And if you like the software to the point that you care about the logo, you can always contact and hire me to make more stuff like this tool. I'm gladly willing to work as a scientific software developer; Specially with computer vision, satellites or artificial intelligence.
+
+***
+
+There are 8 main buttons from top to botton: Load config, generate download links, download images, IA set-up, folder mapper, image spliter, image comparator.

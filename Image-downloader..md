@@ -1,4 +1,4 @@
-# **make sure links are generated**  
+# **Make sure links are generated**  
 ![image](https://user-images.githubusercontent.com/43395153/213807013-2a950196-9578-4c71-8a5a-6f1087d9a247.png)  
 if you don't know how to do that follow the [generate links steps](https://github.com/Igordalessandro/DDM-AI-GOES16CH13/wiki/Link-generation.). 
 

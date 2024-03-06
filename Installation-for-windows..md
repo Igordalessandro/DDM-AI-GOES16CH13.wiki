@@ -11,7 +11,7 @@ RAM: 8GB.
 HD: up to 10GB.  
 
 Dependencies:  
-DDM Requires at least java jdk-19.0.1.(included in the download rar!)  
+DDM Requires at least java jdk-19.0.1
 
 # **How to check and install the Dependencies**  
 
